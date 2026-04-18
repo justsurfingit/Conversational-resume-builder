@@ -1,0 +1,17 @@
+Applied AI Engineer
+
+We are hiring an Applied AI Engineer to build production-grade LLM applications for internal productivity and customer-facing workflows.
+
+Requirements:
+- Strong Python engineering fundamentals
+- Experience integrating LLM APIs into reliable applications
+- Prompt engineering and evaluation mindset
+- Ability to design modular pipelines for structured generation tasks
+- Comfort with developer tooling, CLI workflows, and JSON/YAML based automation
+- Familiarity with latency optimization, observability, and experiment tracking
+- Excellent written communication
+
+Nice to have:
+- Experience with LangChain or other orchestration frameworks
+- Experience building ATS, HR, or document automation products
+

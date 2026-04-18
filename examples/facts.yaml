@@ -1,0 +1,56 @@
+contact:
+  full_name: Anjali Sharma
+  email: anjali.sharma@example.com
+  phone: "+91-90000-00000"
+  location: Bengaluru, India
+  linkedin: linkedin.com/in/anjalisharma
+summary_facts:
+  - 2+ years building Python automation and GenAI developer tooling.
+  - Comfortable with prompt design, evaluation workflows, and data-heavy CLI applications.
+experience:
+  - company: Freelance / Independent
+    title: GenAI Engineer
+    start_date: Jan 2026
+    end_date: Present
+    achievements:
+      - fact: Built a conversational resume builder CLI using Python, LangChain, and OpenAI APIs.
+        evidence: Project brief provided by candidate.
+      - fact: Created a modular prompt-chaining pipeline to enforce consistent section formatting and keyword density.
+        evidence: Project brief provided by candidate.
+      - fact: Reduced factual drift through prompt tuning and blind manual audits.
+        evidence: Project brief provided by candidate.
+      - fact: Benchmarked latency and token usage to cut average completion time by 30 percent.
+        evidence: Project brief provided by candidate.
+projects:
+  - name: Conversational Resume Builder
+    role: Sole Developer
+    duration: Jan 2026
+    technology_stack:
+      - Python
+      - LangChain
+      - OpenAI API
+      - YAML
+    achievements:
+      - fact: Converted plain prompts into ATS-optimized resume outputs.
+        evidence: Project brief provided by candidate.
+      - fact: Wrote structured audit outputs to flag unsupported claims and keyword gaps.
+        evidence: Design requirement for production version.
+education:
+  - institution: Visvesvaraya Technological University
+    degree: Bachelor of Engineering
+    field_of_study: Computer Science
+    graduation_date: 2025
+    details:
+      - Focused on machine learning, NLP, and software engineering fundamentals.
+skills:
+  - Python
+  - LangChain
+  - OpenAI API
+  - Prompt Engineering
+  - CLI Tooling
+  - Evaluation Design
+  - YAML
+  - JSON
+certifications:
+  - Prompt Engineering for Developers
+

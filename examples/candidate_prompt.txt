@@ -1,0 +1,5 @@
+I am Anjali Sharma, a Python and GenAI engineer targeting Applied AI Engineer and LLM Platform roles.
+Build a one-page resume that emphasizes prompt engineering, LangChain pipelines, OpenAI integration,
+CLI tooling, evaluation discipline, and shipping measurable business outcomes.
+Keep it factual, concise, and optimized for ATS systems.
+

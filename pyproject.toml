@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling>=1.26.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "conversational-resume-builder"
+version = "0.1.0"
+description = "ATS-optimized conversational resume builder powered by LangChain and Gemini/OpenAI models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "OpenAI Codex" },
+]
+dependencies = [
+  "langchain>=1.0.0",
+  "langchain-google-genai>=4.0.0",
+  "langchain-openai>=1.0.1",
+  "openai>=2.0.0",
+  "pydantic>=2.9.0",
+  "python-dotenv>=1.0.1",
+  "PyYAML>=6.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.15.0",
+  "pytest>=8.3.5",
+  "pytest-mock>=3.14.0",
+  "ruff>=0.11.0",
+]
+
+[project.scripts]
+resume-builder = "resume_builder.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/resume_builder"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "N", "RUF", "SIM", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
+mypy_path = "src"
+namespace_packages = true
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unreachable = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+strict_equality = true
